@@ -7,7 +7,7 @@ If you want to make a page for any missing commands, copy the format from [Base]
 ## Single Commands
 * [/info](https://github.com/Aid0nModder/AidanBot/wiki/Info-(Command))
 * [/ping](https://github.com/Aid0nModder/AidanBot/wiki/Ping-(Command))
-* [/echo]
+* [/echo](https://github.com/Aid0nModder/AidanBot/wiki/Echo-(Command))
 * [/issue]
 * [/userinfo]
 * [/clone]
