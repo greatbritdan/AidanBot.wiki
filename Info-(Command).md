@@ -1,5 +1,3 @@
-## /info
-
 Info is a basic command that gives info on the bot, it has 2 pages as of `V2`, main and permissions.
 
 * Main shows off a brief description as well as links to other documentation. (Privacy Policy, Terms Of User, Support Server, etc)
