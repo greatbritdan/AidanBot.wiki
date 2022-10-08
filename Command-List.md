@@ -16,18 +16,37 @@ If you want to make a page for any missing commands, copy the format from the ba
 * [UwU](https://github.com/Aid0nModder/AidanBot/wiki/UwU-(Command)) (Message Command)
 * [Info](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command)) (User Command)
 
-## Group Commands
-* [/config]
-* [/role]
-* [/opinion]
-* [/games]
-* [/birthday]
-* [/qotd]
+## Config Commands
+* [/config guild]
+* [/config user]
 
-## Private Commands
-* [/owner]
-* [Eval] (Message Command)
-* [Eval-rerun] (Message Command)
+## Role Commands
+* [/role add]
+* [/role remove]
+
+## Opinion Commands
+* [/opinion rate]
+* [/opinion percent]
+* [/opinion ask]
+* [/opinion decide]
+* [/opinion tierlist]
+* [/opinion poll]
+
+## Games Commands
+* [/games rps]
+* [/games fight]
+* [/games fightclassic]
+
+## Birthday Commands
+* [/birthday set]
+* [/birthday remove]
+* [/birthday upcoming]
+
+## QOTD Commands
+* [/qotd post]
+* [/qotd list]
+* [/qotd ask]
+* [/qotd remove]
 
 ***
 
