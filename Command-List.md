@@ -13,7 +13,7 @@ Here are the latest commands as of `V2`
 * [Info] (User Command)
 
 ## Group Commands
-* [/config](https://github.com/Aid0nModder/AidanBot/wiki/Info-(Command))
+* [/config]
 * [/role]
 * [/opinion]
 * [/games]
