@@ -1,5 +1,5 @@
 ## New In AidanBot!
-* Command A
+* [Base](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))
 * Command B
 * Command C
 
