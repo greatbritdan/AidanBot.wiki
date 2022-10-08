@@ -2,6 +2,10 @@ Welcome to the AidanBot wiki!
 
 Here you can find info, examples and more on AidanBot's commands and features!
 
+```
+Keep in mind that the Wiki is still new and lots of information is missing!
+```
+
 Here are some pages to help get you started on finding what you need -
 
 * [How to setup AidanBot](https://github.com/Aid0nModder/AidanBot/wiki/AidanBot-HowTo's)
