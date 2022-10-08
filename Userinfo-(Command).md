@@ -15,4 +15,4 @@ Command has 1 argument:
 
 (user will be the user you used the command on)
 
-Right click user, hover over 'Apps', click AidanBots 'Info'
+Right click user, hover over 'Apps', click AidanBot's 'Info'
