@@ -6,4 +6,5 @@ Here are some pages to help get you started on finding what you need -
 
 * [How to setup AidanBot]
 * [Command List](https://github.com/Aid0nModder/AidanBot/wiki/Command-List)
-* [Config List]
+* [Guild Config](https://github.com/Aid0nModder/AidanBot/wiki/Guild-(Config))
+* [User Config](https://github.com/Aid0nModder/AidanBot/wiki/User-(Config))
