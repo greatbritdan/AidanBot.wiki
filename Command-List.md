@@ -2,9 +2,11 @@
 
 Here are the latest commands as of `V2`
 
+If you want to make a page for any missing commands, copy the format from [Base](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))!
+
 ## Single Commands
 * [/info](https://github.com/Aid0nModder/AidanBot/wiki/Info-(Command))
-* [/ping]
+* [/ping](https://github.com/Aid0nModder/AidanBot/wiki/Ping-(Command))
 * [/echo]
 * [/issue]
 * [/userinfo]
