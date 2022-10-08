@@ -1,4 +1,4 @@
-UwU allows you to convert any message into UwU speek.
+UwU allows you to convert any message into UwU speak.
 
 ## How To Run (Message command)
 
