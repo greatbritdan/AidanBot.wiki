@@ -13,7 +13,7 @@ If you want to make a page for any missing commands, copy the format from the ba
 * [/issue](https://github.com/Aid0nModder/AidanBot/wiki/Issue-(Command))
 * [/userinfo](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
 * [/clone](https://github.com/Aid0nModder/AidanBot/wiki/Clone-(Command))
-* [UwU] (Message Command)
+* [UwU](https://github.com/Aid0nModder/AidanBot/wiki/UwU-(Command)) (Message Command)
 * [Info](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command)) (User Command)
 
 ## Group Commands
