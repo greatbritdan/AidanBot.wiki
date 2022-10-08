@@ -20,4 +20,4 @@ Command has `n` arguments:
 * optional_arg does this
 * default_arg does this
 
-**/info [required_arg] [*optional_arg] [default_arg=value]**
+/info [required_arg] [*optional_arg] [default_arg=value]
