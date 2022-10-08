@@ -21,3 +21,5 @@ Command has `n` arguments:
 * default_arg does this
 
 /info [required_arg] [*optional_arg] [default_arg=value]
+
+(You can also include some examples down here too)
