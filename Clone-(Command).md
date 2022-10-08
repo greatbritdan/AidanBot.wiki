@@ -12,4 +12,4 @@ Command has 3 arguments:
 * message is the message that will be sent as them.
 * attachment is the attachment.
 
-/info [user] [message] [*attachment]
+/clone [user] [message] [*attachment]
