@@ -11,10 +11,10 @@ If you want to make a page for any missing commands, copy the format from the ba
 * [/ping](https://github.com/Aid0nModder/AidanBot/wiki/Ping-(Command))
 * [/echo](https://github.com/Aid0nModder/AidanBot/wiki/Echo-(Command))
 * [/issue](https://github.com/Aid0nModder/AidanBot/wiki/Issue-(Command))
-* [/userinfo]
+* [/userinfo](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
 * [/clone]
 * [UwU] (Message Command)
-* [Info] (User Command)
+* [Info] (User Command)(https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
 
 ## Group Commands
 * [/config]
