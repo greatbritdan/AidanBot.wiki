@@ -1,5 +1,5 @@
 ## New In AidanBot!
-* [Base](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))
+Nothing yet :/
 
 ## Base!
 * [For making new pages](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))
