@@ -1,3 +1,4 @@
+Thank you for checking out the Wiki, click below to view more common pages!
 
 ***
 
