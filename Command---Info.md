@@ -9,4 +9,5 @@ Info is a basic command that gives info on the bot, it has 2 pages as of `V2`, m
 ## How To Run
 
 Info has 0 arguments
+
 **/info**
