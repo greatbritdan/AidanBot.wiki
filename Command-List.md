@@ -10,7 +10,7 @@ If you want to make a page for any missing commands, copy the format from the ba
 * [/info](https://github.com/Aid0nModder/AidanBot/wiki/Info-(Command))
 * [/ping](https://github.com/Aid0nModder/AidanBot/wiki/Ping-(Command))
 * [/echo](https://github.com/Aid0nModder/AidanBot/wiki/Echo-(Command))
-* [/issue]
+* [/issue](https://github.com/Aid0nModder/AidanBot/wiki/Issue-(Command))
 * [/userinfo]
 * [/clone]
 * [UwU] (Message Command)
