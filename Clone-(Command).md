@@ -13,5 +13,3 @@ Command has 3 arguments:
 * attachment is the attachment.
 
 /info [user] [message] [*attachment]
-
-(You can also include some examples down here too)
