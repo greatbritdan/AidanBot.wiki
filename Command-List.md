@@ -14,7 +14,7 @@ If you want to make a page for any missing commands, copy the format from the ba
 * [/userinfo](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
 * [/clone]
 * [UwU] (Message Command)
-* [Info] (User Command)(https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
+* [Info](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command)) (User Command)
 
 ## Group Commands
 * [/config]
