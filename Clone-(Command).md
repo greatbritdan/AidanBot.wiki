@@ -6,7 +6,7 @@ Clone allows you to say stuff as another user using webhooks, keep in mind the b
 
 ## How To Run
 
-Command has 3 arguments:
+Clone has 3 arguments:
 
 * user is the user you wish to clone, keep in mind they must be in the server.
 * message is the message that will be sent as them.
