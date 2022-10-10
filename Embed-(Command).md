@@ -15,7 +15,7 @@ Embed has 9 arguments:
 /embed [title] [description] [color] [timestamp=False] [header=False] [footer=False] [field1=False] [field2=False] [field3=False]
 
 ### Basic Embed
-/embed title="This is a title" description="This is a description" color="default" timestamp=True header="This is a header" footer="This is a footer"
+* /embed title="This is a title" description="This is a description" color="default" timestamp=True header="This is a header" footer="This is a footer"
 ```
 RAW
 ---
@@ -23,8 +23,8 @@ RAW
 ```
 
 ### Field Embeds
-/embed title="Title" description="description" color="default" field1="This is the title|This is the value", field1="This is the title 2|This is the value 2" (Not inline)
-/embed title="Title" description="description" color="default" field1="This is the title|This is the value|true", field1="This is the title 2|This is the value 2|true" (Inline)
+* /embed title="Title" description="description" color="default" field1="This is the title|This is the value", field1="This is the title 2|This is the value 2" (Not inline)
+* /embed title="Title" description="description" color="default" field1="This is the title|This is the value|true", field1="This is the title 2|This is the value 2|true" (Inline)
 
 ```
 RAW
