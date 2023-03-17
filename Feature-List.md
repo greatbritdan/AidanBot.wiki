@@ -6,7 +6,7 @@ If you're looking for info on spesific commands then check out [Command List](ht
 
 ## Key Features
 * [Onboarding]
-* [Question Of The Day]
+* [Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature))
 * [Birthday]
 * [Reply Bot]
 * [Feeds]
