@@ -1,4 +1,4 @@
-Config is a set of commands that allow you to modify the functionality of AidanBot. Config user allows you to modify values specific to yourself and your account, for a full list check [Guild config](https://github.com/Aid0nModder/AidanBot/wiki/User-(Config))
+Config is a set of commands that allow you to modify the functionality of AidanBot. Config user allows you to modify values specific to yourself and your account, for a full list check [User config](https://github.com/Aid0nModder/AidanBot/wiki/User-(Config))
 
 ## How To Run
 
