@@ -7,8 +7,8 @@ Role allows users to pick their own roles by simply adding [R] to a role, as wel
 
 Role has 3 arguments:
 
-* Action is the action that will be taken, either Add or Remove.
-* Role is the role to give or take.
-* User is the user that will receive or lose a role, defaults to the current user.
+* action is the action that will be taken, either Add or Remove.
+* role is the role to give or take.
+* user is the user that will receive or lose a role, defaults to the current user.
 
 /info [action] [role] [*user]
