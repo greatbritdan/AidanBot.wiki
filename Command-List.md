@@ -16,8 +16,8 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [Info](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command)) (User Command)
 
 ## Config Commands
-* [/config guild]
-* [/config user]
+* [/config guild](https://github.com/Aid0nModder/AidanBot/wiki/Config-guild-(Command))
+* [/config user](https://github.com/Aid0nModder/AidanBot/wiki/Config-user-(Command))
 
 ## Opinion Commands
 * [/opinion rate]
