@@ -2,6 +2,8 @@
 
 Here are the latest commands as of `V3`
 
+If you're looking for info on specific features then check out [Feature List](https://github.com/Aid0nModder/AidanBot/wiki/Feature-List).
+
 If you want to make a page for any missing commands, make sure to use the official [Base](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))!
 
 ## Single Commands
@@ -38,7 +40,7 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/birthday upcoming]
 
 ## QOTD Commands
-Looking for info about QOTD in general? See [Question Of The Day].
+Looking for info about QOTD in general? See [Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature)).
 * [/qotd list](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-list-(Command))
 * [/qotd ask](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-ask-(Command))
 * [/qotd edit](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-edit-(Command))
