@@ -7,6 +7,6 @@ QOTD is a system that allows users to submit questions and receive a random one 
 
 ## How To Run
 
-Command has 0 arguments:
+QOTD list has 0 arguments:
 
 /qotd list
