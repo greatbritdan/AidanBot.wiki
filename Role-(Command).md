@@ -1,6 +1,7 @@
 Role allows users to pick their own roles by simply adding [R] to a role, as well as allow server mods to give and remove roles to other users.
 
 ## Limitations
+* Command functionality may be limited to **MODS ONLY**, this is if you try to add or remove roles that are not allowed or to other users.
 * Command requires the `manage_roles` permission to add/remove roles without [R] or to other users.
 
 ## How To Run
