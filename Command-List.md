@@ -12,9 +12,12 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/echo](https://github.com/Aid0nModder/AidanBot/wiki/Echo-(Command))
 * [/role](https://github.com/Aid0nModder/AidanBot/wiki/Role-(Command))
 * [/issue](https://github.com/Aid0nModder/AidanBot/wiki/Issue-(Command))
-* [/userinfo](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
 * [/clone](https://github.com/Aid0nModder/AidanBot/wiki/Clone-(Command))
 * [UwU](https://github.com/Aid0nModder/AidanBot/wiki/UwU-(Command)) (Message Command)
+
+## Info Commands
+* [/userinfo](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
+* [/guildinfo](https://github.com/Aid0nModder/AidanBot/wiki/Guildinfo-(Command))
 * [Info](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command)) (User Command)
 
 ## Config Commands
@@ -28,6 +31,7 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/opinion decide]
 * [/opinion tierlist]
 * [/opinion poll]
+* [/opinion 8ball]
 
 ## Games Commands
 * [/games rps]
@@ -46,6 +50,10 @@ Looking for info about QOTD in general? See [Question Of The Day](https://github
 * [/qotd edit](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-edit-(Command))
 * [/qotd remove](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-remove-(Command))
 * [/qotd reroll](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-reroll-(Command))
+
+## Suggestion Bot
+* [/suggestbot list]
+* [/suggestbot generate]
 
 ***
 
