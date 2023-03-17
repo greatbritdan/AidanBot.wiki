@@ -38,10 +38,11 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/birthday upcoming]
 
 ## QOTD Commands
-* [/qotd post]
-* [/qotd list]
-* [/qotd ask]
-* [/qotd remove]
+* [/qotd list](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-reroll-(Command))
+* [/qotd ask](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-ask-(Command))
+* [/qotd edit](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-edit-(Command))
+* [/qotd remove](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-remove-(Command))
+* [/qotd reroll](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-reroll-(Command))
 
 ***
 
