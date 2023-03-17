@@ -8,6 +8,7 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/info](https://github.com/Aid0nModder/AidanBot/wiki/Info-(Command))
 * [/ping](https://github.com/Aid0nModder/AidanBot/wiki/Ping-(Command))
 * [/echo](https://github.com/Aid0nModder/AidanBot/wiki/Echo-(Command))
+* [/role](https://github.com/Aid0nModder/AidanBot/wiki/Role-(Command))
 * [/issue](https://github.com/Aid0nModder/AidanBot/wiki/Issue-(Command))
 * [/userinfo](https://github.com/Aid0nModder/AidanBot/wiki/Userinfo-(Command))
 * [/clone](https://github.com/Aid0nModder/AidanBot/wiki/Clone-(Command))
@@ -17,10 +18,6 @@ If you want to make a page for any missing commands, make sure to use the offici
 ## Config Commands
 * [/config guild]
 * [/config user]
-
-## Role Commands
-* [/role add]
-* [/role remove]
 
 ## Opinion Commands
 * [/opinion rate]
