@@ -10,4 +10,4 @@ bla bla bla
 * `other value`: What the value does, these are for things that don't/won't only relate to one feature like timezone.
 
 ## Commands
-* [/command](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-list-(Command))
+* [/command](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Feature))
