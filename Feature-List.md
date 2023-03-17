@@ -4,6 +4,8 @@ Here are the latest features as of `V3`
 
 If you're looking for info on specific commands then check out [Command List](https://github.com/Aid0nModder/AidanBot/wiki/Command-List).
 
+If you want to make a page for any missing features , make sure to use the official [Base](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Feature))!
+
 ## Key Features
 * [Onboarding]
 * [Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature))
