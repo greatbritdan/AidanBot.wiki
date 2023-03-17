@@ -38,6 +38,7 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/birthday upcoming]
 
 ## QOTD Commands
+Looking for info about QOTD in general? See [Question Of The Day].
 * [/qotd list](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-list-(Command))
 * [/qotd ask](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-ask-(Command))
 * [/qotd edit](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-edit-(Command))
