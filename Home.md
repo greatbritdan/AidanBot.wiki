@@ -13,3 +13,5 @@ Here are some pages to help get you started on finding what you need -
 * [Command List](https://github.com/Aid0nModder/AidanBot/wiki/Command-List)
 * [Guild Config](https://github.com/Aid0nModder/AidanBot/wiki/Guild-(Config))
 * [User Config](https://github.com/Aid0nModder/AidanBot/wiki/User-(Config))
+* [Versions](https://github.com/Aid0nModder/AidanBot/wiki/Versions)
+
