@@ -5,7 +5,7 @@ Nothing yet :/
 
 ## Base!
 * [For making new pages (Commands)](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))
-* [For making new pages (Features)](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))
+* [For making new pages (Features)](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Feature))
 
 ***
 
