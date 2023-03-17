@@ -6,6 +6,5 @@ Birthday is a set of commands to do with users birthdays, users can set their bi
 * `birthday_role`: The role to give a member when it's their birthday.
 
 ## Commands
-* [/birthday set](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-set-(Command))
-* [/birthday remove](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-remove-(Command))
+* [/birthday change](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-change-(Command))
 * [/birthday upcoming](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-upcoming-(Command))
