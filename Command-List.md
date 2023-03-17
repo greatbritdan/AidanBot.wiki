@@ -35,11 +35,12 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/games fightclassic]
 
 ## Birthday Commands
-* [/birthday set]
-* [/birthday remove]
-* [/birthday upcoming]
+Looking for info about Birthday in general? See [Birthday](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-(Feature)).
+* [/birthday set](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-set-(Command))
+* [/birthday remove](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-remove-(Command))
+* [/birthday upcoming](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-upcoming-(Command))
 
-## QOTD Commands
+## Question Of The Day Commands
 Looking for info about QOTD in general? See [Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature)).
 * [/qotd list](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-list-(Command))
 * [/qotd ask](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-ask-(Command))
