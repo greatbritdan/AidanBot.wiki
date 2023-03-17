@@ -10,4 +10,4 @@ QOTD is a system that allows users to submit questions and receive a random one 
 QOTD remove has 1 argument:
 * questionid is the ID of question you want removed.
 
-/qotd ask [questionid]
+/qotd remove [questionid]
