@@ -36,8 +36,7 @@ If you want to make a page for any missing commands, make sure to use the offici
 
 ## Birthday Commands
 Looking for info about Birthday in general? See [Birthday](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-(Feature)).
-* [/birthday set](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-set-(Command))
-* [/birthday remove](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-remove-(Command))
+* [/birthday change](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-change-(Command))
 * [/birthday upcoming](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-upcoming-(Command))
 
 ## Question Of The Day Commands
