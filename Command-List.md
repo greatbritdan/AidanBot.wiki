@@ -1,6 +1,6 @@
 ## All Current Commands
 
-Here are the latest commands as of `V2`
+Here are the latest commands as of `V3`
 
 If you want to make a page for any missing commands, make sure to use the official [Base](https://github.com/Aid0nModder/AidanBot/wiki/Base-(Command))!
 
