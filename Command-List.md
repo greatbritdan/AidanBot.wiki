@@ -52,6 +52,7 @@ Looking for info about QOTD in general? See [Question Of The Day](https://github
 * [/qotd reroll](https://github.com/Aid0nModder/AidanBot/wiki/QOTD-reroll-(Command))
 
 ## Suggestion Bot
+Looking for info about Suggestion Bot in general? See [Suggestion Bot](https://github.com/Aid0nModder/AidanBot/wiki/Suggestion-Bot-(Feature))
 * [/suggestbot list]
 * [/suggestbot generate]
 
