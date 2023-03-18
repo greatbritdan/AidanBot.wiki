@@ -5,7 +5,7 @@ Userinfo (or the Info user command) allows you to see data about a user in or ou
 
 ## How To Run (Slash Command)
 
-Command has 1 argument:
+Userinfo has 1 argument:
 
 * user is the user to show details about
 
