@@ -1,4 +1,4 @@
-QOTD is a system that allows users to submit questions and receive a random one each day, QOTD remove is the command that allows people to remove questions, users with `mod_role` will be able to remove any question.
+[Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature)) is a system that allows users to submit questions and receive a random one each day, QOTD remove is the command that allows people to remove questions, users with `mod_role` will be able to remove any question.
 
 ## Limitations
 * Command is limited to **GUILDS ONLY**! (if it can only be used in guilds)
