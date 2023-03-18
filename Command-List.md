@@ -54,7 +54,7 @@ Looking for info about QOTD in general? See [Question Of The Day](https://github
 ## Suggestion Bot
 Looking for info about Suggestion Bot in general? See [Suggestion Bot](https://github.com/Aid0nModder/AidanBot/wiki/Suggestion-Bot-(Feature))
 * [/suggestbot info](https://github.com/Aid0nModder/AidanBot/wiki/Suggestbot-info-(Command))
-* [/suggestbot generate](https://github.com/Aid0nModder/AidanBot/Suggestbot-generate-(Command))
+* [/suggestbot generate](https://github.com/Aid0nModder/AidanBot/wiki/Suggestbot-generate-(Command))
 
 ***
 
