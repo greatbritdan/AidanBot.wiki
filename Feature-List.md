@@ -12,7 +12,7 @@ If you want to make a page for any missing features , make sure to use the offic
 * [Birthday](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-(Feature))
 * [Moderation]
 * [Reply Bot]
-* [Suggestion Bot]
+* [Suggestion Bot](https://github.com/Aid0nModder/AidanBot/wiki/Suggestion-Bot-(Feature))
 * [Feeds]
 * [Nitron't]
 
