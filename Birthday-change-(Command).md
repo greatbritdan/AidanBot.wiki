@@ -1,4 +1,4 @@
-Birthday is a set of commands to do with users birthdays, Birthday change allows a user to set or remove their birthday globally.
+[Birthday](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-(Feature)) is a set of commands to do with users birthdays, Birthday change allows a user to set or remove their birthday globally.
 
 ## How To Run
 
