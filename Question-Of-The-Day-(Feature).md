@@ -1,4 +1,4 @@
-QOTD is a system that allows users to submit questions and receive a random one each day.
+Question Of The Day is a system that allows users to submit questions and receive a random one each day.
 
 ## Default questions
 AidanBot comes preloaded with questions for when users run out.
