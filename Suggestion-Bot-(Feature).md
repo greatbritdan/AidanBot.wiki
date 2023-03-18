@@ -2,4 +2,4 @@ Suggestion Bot is a port of the [Mari0 Suggestion Bot](https://twitter.com/Mari0
 
 ## Commands
 * [/suggestbot info](https://github.com/Aid0nModder/AidanBot/wiki/Suggestbot-info-(Command))
-* [/suggestbot generate](https://github.com/Aid0nModder/AidanBot/Suggestbot-generate-(Command))
+* [/suggestbot generate](https://github.com/Aid0nModder/AidanBot/wiki/Suggestbot-generate-(Command))
