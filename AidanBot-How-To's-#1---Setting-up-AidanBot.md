@@ -1,1 +1,0 @@
-So you've just added AidanBot to your server, what now?
