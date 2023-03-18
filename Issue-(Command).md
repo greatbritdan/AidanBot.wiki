@@ -2,7 +2,7 @@ Issue is a command that allows you to create GitHub issues from Discord, useful 
 
 ## How To Run
 
-Command has 5 arguments:
+Issue has 5 arguments:
 
 * title is the title of the issue. Use this to describe the issue/feature in around 10 words
 * body is the body of the issue. Explain what the issue/feature is in depth
