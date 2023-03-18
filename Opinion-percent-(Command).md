@@ -10,6 +10,5 @@ Opinion percent has 2 argument:
 /opinion percent [something] [*someone]
 
 For example
-`/opinion percent something:dumb` may return 'You are 65% dumb'
-
-`/opinion percent something:dumb someone:this server` may return 'this server is 65% dumb'
+* `/opinion percent something:dumb` may return 'You are 65% dumb'
+* `/opinion percent something:dumb someone:this server` may return 'this server is 65% dumb'
