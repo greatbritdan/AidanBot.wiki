@@ -2,6 +2,6 @@ Suggestion Bot is a port of the [Mari0 Suggestion Bot](https://twitter.com/Mari0
 
 ## How To Run
 
-Command has 0 arguments:
+Suggestbot info has 0 arguments:
 
 /Suggestbot info
