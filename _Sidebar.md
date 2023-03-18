@@ -9,4 +9,4 @@ Nothing yet :/
 
 ***
 
-### Looking for more? Check out [Command List](https://github.com/Aid0nModder/AidanBot/wiki/Command-List)
+### Looking for more? Check out the [Command List](https://github.com/Aid0nModder/AidanBot/wiki/Command-List) or [Feature List](https://github.com/Aid0nModder/AidanBot/wiki/Feature-List)
