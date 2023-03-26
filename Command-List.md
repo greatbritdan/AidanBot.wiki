@@ -29,8 +29,8 @@ If you want to make a page for any missing commands, make sure to use the offici
 * [/opinion percent](https://github.com/Aid0nModder/AidanBot/wiki/Opinion-percent-(Command))
 * [/opinion ask](https://github.com/Aid0nModder/AidanBot/wiki/Opinion-ask-(Command))
 * [/opinion decide](https://github.com/Aid0nModder/AidanBot/wiki/Opinion-decide-(Command))
-* [/opinion tierlist]
-* [/opinion poll]
+* [/opinion tierlist](https://github.com/Aid0nModder/AidanBot/wiki/Opinion-tierlist-(Command))
+* [/opinion poll](https://github.com/Aid0nModder/AidanBot/wiki/Opinion-poll-(Command))
 * [/opinion 8ball](https://github.com/Aid0nModder/AidanBot/wiki/Opinion-8ball-(Command))
 
 ## Games Commands
