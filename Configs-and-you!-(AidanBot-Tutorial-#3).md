@@ -2,9 +2,10 @@ Commands are cool and all but configs allow you to make the most of AidanBot! Us
 
 ## Whats a config?
 Configs is a set of data specific to your server that tells AidanBot what to do, like sending a message when a user joins the server!
-You can access this data through [/config guild](wdadad).
+You can access this data through [/config guild](https://github.com/Aid0nModder/AidanBot/wiki/Config-guild-(Command)). As well as this your users have access to their own settings through [/config user](https://github.com/Aid0nModder/AidanBot/wiki/Config-user-(Command)). This allows them to setup data globally for things like birthday.
 
-As well as this your users have access to their own settings through [/config user](dadwada). This allows them to setup data globally for things like birthday.
+For more info on config options for guilds see [guild (Config)](https://github.com/Aid0nModder/AidanBot/wiki/Guild-(Config)).
+For more info on config options for users see [User (Config)](https://github.com/Aid0nModder/AidanBot/wiki/User-(Config)).
 
 ## The basics!
 Run `/config guild action:List` to see all the data on the server and what they're set too, you may be a little overwhelmed at first but this allows you to check data from a glance.
@@ -17,7 +18,7 @@ To start, lets say you want AidanBot to wave to new users, you can do that throu
 
 ![image](https://user-images.githubusercontent.com/71894636/227765796-ae19c25f-34da-4807-a88f-5ae7c89ba519.png)
 
-2. Next, we need to set the message, just like before you can set it using the "Set" option, join_message is special as in it allows you to add data about the user or guild using {}. For example in order to say "👋 Hello Aidan!" You'd set it to "👋 Hello {user.name}!" (For more info on what options there are see [here](wadfwfwaf). So lets set it like we did before like `/config guild action:Set name:join_message value:👋 Hello {user.name}!`
+2. Next, we need to set the message, just like before you can set it using the "Set" option, join_message is special as in it allows you to add data about the user or guild using {}. For example in order to say "👋 Hello Aidan!" You'd set it to "👋 Hello {user.name}!" (For more info on what options there are see [here](https://github.com/Aid0nModder/AidanBot/wiki/Guild-(Config))). So lets set it like we did before like `/config guild action:Set name:join_message value:👋 Hello {user.name}!`
 
 ![image](https://user-images.githubusercontent.com/71894636/227765908-966eb8dc-3cd1-4736-a791-c70e95d786f9.png)
 
