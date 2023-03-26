@@ -10,4 +10,4 @@ Bot chat is where most of AidanBot's work is done, I also check if quite often a
 ## Private message me
 Through either discord or github is fine altho I'll be more likely to respond quicker on discord. Don't do this unless it's serious or something that users can abuse ad would be best kept private.
 
-No matter how you reach out thank you for reporting it and helping to improve Aidan Bot!
+No matter how you reach out thank you for reporting it and helping to improve AidanBot!
