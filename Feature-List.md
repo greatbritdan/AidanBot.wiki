@@ -11,7 +11,7 @@ If you want to make a page for any missing features , make sure to use the offic
 * [Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature))
 * [Birthday](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-(Feature))
 * [Moderation]
-* [Reply Bot]
+* [Reply Bot](https://github.com/Aid0nModder/AidanBot/wiki/Reply-Bot-(Feature))
 * [Suggestion Bot](https://github.com/Aid0nModder/AidanBot/wiki/Suggestion-Bot-(Feature))
 * [Nitron't](https://github.com/Aid0nModder/AidanBot/wiki/Nitront-(Feature))
 
