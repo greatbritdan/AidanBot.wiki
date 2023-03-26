@@ -13,8 +13,7 @@ If you want to make a page for any missing features , make sure to use the offic
 * [Moderation]
 * [Reply Bot]
 * [Suggestion Bot](https://github.com/Aid0nModder/AidanBot/wiki/Suggestion-Bot-(Feature))
-* [Feeds]
-* [Nitron't]
+* [Nitron't](https://github.com/Aid0nModder/AidanBot/wiki/Nitront-(Feature))
 
 ***
 
