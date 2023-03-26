@@ -11,5 +11,5 @@ By starting a message with "replybot" you can change some settings or get some i
 - "replybot changefocus <user_id>": sets the current focus to the user with the given id, they must be in the server.
 - "replybot resetfocus": resets the focus to false, this means he'll talk to anyone without getting mad.
 
-## Config values (Remove if empty)
+## Config values
 * `replybot_channel`: A channel/list of channels where Aidanbot can talk
