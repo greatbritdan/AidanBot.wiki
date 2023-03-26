@@ -1,6 +1,6 @@
 Opinion tierlist is a command that lets AidanBot make one, he comes built in with the default scale (S,A,B,C,D,E,F) but you can make custom tiers too.
 
-## Limitations (Delete if empty)
+## Limitations
 * Command functionality may be limited to **OWNER ONLY**, only the owner can use more than 10 tiers!
 
 ## How To Run
