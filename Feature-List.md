@@ -10,7 +10,7 @@ If you want to make a page for any missing features , make sure to use the offic
 * [Onboarding](https://github.com/Aid0nModder/AidanBot/wiki/Onboarding-(Feature))
 * [Question Of The Day](https://github.com/Aid0nModder/AidanBot/wiki/Question-Of-The-Day-(Feature))
 * [Birthday](https://github.com/Aid0nModder/AidanBot/wiki/Birthday-(Feature))
-* [Moderation]
+* [Moderation](https://github.com/Aid0nModder/AidanBot/wiki/Moderation-(Feature))
 * [Reply Bot](https://github.com/Aid0nModder/AidanBot/wiki/Reply-Bot-(Feature))
 * [Suggestion Bot](https://github.com/Aid0nModder/AidanBot/wiki/Suggestion-Bot-(Feature))
 * [Nitron't](https://github.com/Aid0nModder/AidanBot/wiki/Nitront-(Feature))
