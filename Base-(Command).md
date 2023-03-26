@@ -3,7 +3,6 @@ This is a base for all command pages, this is where you'd explain what the comma
 * Use lists to explain what multiple functions do
 
 ## Limitations (Delete if empty)
-* Command can only be run every `n` seconds! (if it has a cooldown)
 * Command is limited to **OWNER ONLY**! (if it can only be used by Aidan#8883)
 * Command is limited to **MODS ONLY**! (if it can only be used by users with the [mod_role] config option if set)
 * Command is limited to **GUILDS ONLY**! (if it can only be used in guilds)
